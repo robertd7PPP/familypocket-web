@@ -1,894 +1,522 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-NZ">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FamilyPocket | Kids’ Allowance &amp; Pocket Money Tracker</title>
-  <meta name="description" content="Track kids' pocket money balances, spending, wishlists, allowance and jobs. No kid bank accounts, debit cards, kid logins, real money held or ads." />
-  <meta property="og:title" content="FamilyPocket - Pocket money tracking before kid banking" />
-  <meta property="og:description" content="Track kids' pocket money balances, spending, wishlists, allowance and jobs. No kid bank accounts, debit cards or kid logins. Parents stay in control." />
-  <meta property="og:type" content="website" />
-  <meta property="og:image" content="https://www.familypocket.co.nz/app-icon.png" />
-  <meta property="og:image:width" content="1024" />
-  <meta property="og:image:height" content="1024" />
-  <meta property="og:url" content="https://www.familypocket.co.nz/" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="FamilyPocket - Pocket money tracking before kid banking" />
-  <meta name="twitter:description" content="Track kids' pocket money balances, spending, wishlists, allowance and jobs. No kid bank accounts, debit cards or kid logins." />
-  <meta name="twitter:image" content="https://www.familypocket.co.nz/app-icon.png" />
-  <link rel="icon" href="/app-icon-small.png" />
-  <link rel="canonical" href="https://www.familypocket.co.nz/" />
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://www.familypocket.co.nz/#organization",
-        "name": "FamilyPocket",
-        "url": "https://www.familypocket.co.nz/",
-        "logo": "https://www.familypocket.co.nz/app-icon.png",
-        "sameAs": [
-          "https://apps.apple.com/app/familypocket-pocket-money/id6764750428",
-          "https://play.google.com/store/apps/details?id=com.familypocket.app"
-        ]
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://www.familypocket.co.nz/#website",
-        "url": "https://www.familypocket.co.nz/",
-        "name": "FamilyPocket",
-        "publisher": { "@id": "https://www.familypocket.co.nz/#organization" }
-      },
-      {
-        "@type": "MobileApplication",
-        "@id": "https://www.familypocket.co.nz/#app",
-        "name": "FamilyPocket: Pocket Money",
-        "operatingSystem": "iOS, Android",
-        "applicationCategory": "FinanceApplication",
-        "description": "Track kids' pocket money balances, spending, wishlists, allowance and jobs. No kid bank accounts, debit cards, kid logins, real money held or ads.",
-        "url": "https://www.familypocket.co.nz/",
-        "publisher": { "@id": "https://www.familypocket.co.nz/#organization" },
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "NZD" }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.familypocket.co.nz/#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Is FamilyPocket a bank account?",
-            "acceptedAnswer": { "@type": "Answer", "text": "No. FamilyPocket is a pocket money tracker. It does not hold money, issue cards or move funds." }
-          },
-          {
-            "@type": "Question",
-            "name": "Does FamilyPocket hold real money?",
-            "acceptedAnswer": { "@type": "Answer", "text": "No. FamilyPocket does not hold, store, move or manage real money. It records pocket money balances agreed within your family." }
-          },
-          {
-            "@type": "Question",
-            "name": "Does my kid need an account?",
-            "acceptedAnswer": { "@type": "Answer", "text": "No. Kids do not need separate accounts, emails or sign-ups. Parents can add kids using names, nicknames or labels." }
-          },
-          {
-            "@type": "Question",
-            "name": "Is there advertising?",
-            "acceptedAnswer": { "@type": "Answer", "text": "No. FamilyPocket is ad-free. It does not show ads to parents or kids." }
-          },
-          {
-            "@type": "Question",
-            "name": "Can kids use FamilyPocket on their own device?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Hand a kid any spare phone - Android or iPhone - and join it to your household with a code. No kid email or sign-up is needed." }
-          },
-          {
-            "@type": "Question",
-            "name": "How do jobs work?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Parents create jobs in the app. Once a kid has joined their own device with a code, they can claim a job when it's done - and money is only added after a parent approves. Jobs can be one-off or repeating, and you choose which kids can claim each one." }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I edit or delete something?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Swipe left on a card to reveal its actions, then tap Edit or Delete. This works for jobs, wishlist items on parent and kid devices, and selected cards in Settings: the family name and your name can be edited, while kids can be edited or deleted. If a job has a claim waiting for review, approve or decline the claim first. You’ll still be asked to confirm before anything is deleted." }
-          },
-          {
-            "@type": "Question",
-            "name": "Is FamilyPocket free?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes - FamilyPocket is free to use, including kid devices, allowance and jobs. An optional Family Plan keeps everything running without limits for busy households." }
-          }
-        ]
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050d3d">
+<title>FamilyPocket | Kids’ Allowance &amp; Pocket Money Tracker</title>
+<meta name="description" content="Pocket money tracking before kid banking. Track kids’ balances, allowance, chores, spending and wishlists. No debit cards, kid logins or ads.">
+<link rel="canonical" href="https://www.familypocket.co.nz/">
+<link rel="icon" href="/app-icon-small.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FamilyPocket">
+<meta property="og:url" content="https://www.familypocket.co.nz/">
+<meta property="og:title" content="FamilyPocket | Pocket money tracking before kid banking">
+<meta property="og:description" content="Pocket money the whole family can see. Start with just your phone, then share for free across your family’s devices.">
+<meta property="og:image" content="https://www.familypocket.co.nz/media/familypocket-family.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="FamilyPocket shows the same $86.01 balance to a parent and Leo.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FamilyPocket | Pocket money tracking before kid banking">
+<meta name="twitter:description" content="Pocket money tracking before kid banking. Track kids’ balances, allowance, chores, spending and wishlists. No debit cards, kid logins or ads.">
+<meta name="twitter:image" content="https://www.familypocket.co.nz/media/familypocket-family.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.familypocket.co.nz/#organization",
+      "name": "FamilyPocket",
+      "url": "https://www.familypocket.co.nz/",
+      "logo": "https://www.familypocket.co.nz/app-icon.png",
+      "sameAs": [
+        "https://apps.apple.com/app/familypocket-pocket-money/id6764750428",
+        "https://play.google.com/store/apps/details?id=com.familypocket.app"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.familypocket.co.nz/#website",
+      "url": "https://www.familypocket.co.nz/",
+      "name": "FamilyPocket",
+      "publisher": {
+        "@id": "https://www.familypocket.co.nz/#organization"
       }
-    ]
-  }
-  </script>
-
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --navy:        #3574E8;
-      --navy-light:  #EAF1FE;
-      --amber:       #F5A623;
-      --amber-light: #FEF3C7;
-      --teal:        #2ABFBF;
-      --coral:       #F26B5B;
-      --success:     #22C55E;
-      --danger:      #EF4444;
-      --bg:          #F5F5F7;
-      --card:        #FFFFFF;
-      --text:        #1A1A2E;
-      --text-sec:    #6B7280;
-      --text-muted:  #9CA3AF;
-      --border:      #E5E7EB;
-      --border-lt:   #F3F4F6;
-      --shadow:      0 1px 4px rgba(0,0,0,0.06);
-      --shadow-md:   0 4px 16px rgba(0,0,0,0.10);
-      --r-sm: 8px; --r-md: 12px; --r-lg: 16px; --r-xl: 24px; --r-full: 9999px;
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://www.familypocket.co.nz/#app",
+      "name": "FamilyPocket: Pocket Money",
+      "operatingSystem": "iOS, iPadOS, Android",
+      "applicationCategory": "FinanceApplication",
+      "description": "Pocket money tracking before kid banking. Track kids’ balances, allowance, chores, spending and wishlists. No debit cards, kid logins or ads.",
+      "url": "https://www.familypocket.co.nz/",
+      "publisher": {
+        "@id": "https://www.familypocket.co.nz/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "NZD",
+        "description": "Free to download and share across multiple devices. Includes 20 job payments per household. After that, more job payments and automatic weekly allowances require the plan."
+      },
+      "image": "https://www.familypocket.co.nz/app-icon.png",
+      "installUrl": [
+        "https://apps.apple.com/app/familypocket-pocket-money/id6764750428",
+        "https://play.google.com/store/apps/details?id=com.familypocket.app"
+      ],
+      "featureList": [
+        "Pocket money balances and transaction history",
+        "Weekly allowances",
+        "Jobs and chore approvals",
+        "Wishlists",
+        "Free sharing across multiple devices",
+        "Optional Kids View on a shared device"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.familypocket.co.nz/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I use FamilyPocket on my own?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Start with a name, nickname or label and a balance for each child. Record money in and out on your phone. Add weekly allowances, jobs or a device for the kids whenever you’re ready."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does FamilyPocket hold real money?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. You look after the money. FamilyPocket records the balances you agree on as a family. It doesn’t hold or transfer funds, issue debit cards or provide banking services."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are there any ads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. FamilyPocket is ad-free for parents and kids. The optional Family Plan helps fund the app."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do the kids need an account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Kids don’t need an email address or their own login. If you choose to link a device, they can check their balance, see recent transactions, claim jobs and update their wishlist."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can both parents track pocket money?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Link another parent’s phone for free with your household invite code. You can both update the same record, even if one of you uses an iPhone and the other uses Android."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if we don’t pay for chores?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can just record gifts and spending, or set an automatic weekly allowance for each child. You can skip the next allowance when you need to."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do jobs and chores work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Choose who can do each job, how much it’s worth and whether it repeats. You can record a completed job yourself. If a child claims a job, you can approve or decline it. Their balance only goes up when you approve it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does a wishlist work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kids can add something they’re saving for and its price. FamilyPocket shows how much more they need or whether they have enough. It doesn’t put money aside or buy anything."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is FamilyPocket free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can add money, record spending and share FamilyPocket across multiple devices for free. Weekly allowances are free until your household has used its 20 free job payments. After that, an annual Family Plan is needed for more job payments and automatic weekly allowances."
+          }
+        }
+      ]
     }
-
-    html { scroll-behavior: smooth; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; -webkit-text-size-adjust: 100%; }
-    a { color: inherit; text-decoration: none; }
-
-    /* ── Nav ── */
-    nav {
-      position: sticky; top: 0; z-index: 100;
-      background: rgba(255,255,255,0.92); backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border);
-      padding: 0 20px; height: 56px;
-      display: flex; align-items: center; justify-content: space-between;
-    }
-    .nav-brand { display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 700; letter-spacing: -0.01em; }
-    .nav-brand img { width: 30px; height: 30px; border-radius: 7px; }
-    .nav-brand span b { color: var(--navy); }
-    .nav-links { display: none; }
-    .nav-cta {
-      display: flex; align-items: center; gap: 8px;
-      background: var(--navy); color: white;
-      padding: 9px 16px; border-radius: var(--r-md);
-      font-size: 14px; font-weight: 600;
-    }
-    .nav-cta svg { flex-shrink: 0; }
-
-    /* ── Hero ── */
-    .hero { max-width: 1100px; margin: 0 auto; padding: 48px 20px 52px; text-align: center; }
-    .hero-tag { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: var(--navy); background: var(--navy-light); padding: 5px 12px; border-radius: var(--r-full); display: inline-block; margin-bottom: 18px; text-transform: uppercase; }
-    .hero h1 { font-size: 32px; font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 16px; }
-    .hero h1 em { color: var(--navy); font-style: normal; }
-    .hero p { font-size: 16px; color: var(--text-sec); line-height: 1.65; margin-bottom: 24px; }
-    .cta-row { display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; margin-bottom: 18px; }
-    .btn-appstore { display: inline-block; line-height: 0; }
-    .btn-appstore img { height: 40px; width: auto; display: block; }
-    .btn-googleplay { display: inline-block; line-height: 0; }
-    .btn-googleplay img { height: 40px; width: auto; display: block; }
-    .badge-row { display: flex; align-items: center; gap: 10px; flex-wrap: nowrap; }
-    .hero .badge-row img { height: 36px; }
-    .btn-secondary-link { font-size: 15px; font-weight: 600; color: var(--navy); }
-    .hero-facebook { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 14px; color: var(--text-sec); font-size: 13px; font-weight: 600; line-height: 1.3; }
-    .hero-facebook:hover { color: var(--navy); }
-    .hero-facebook img { width: 18px; height: 18px; flex: 0 0 auto; }
-    .trust-line { font-size: 13px; color: var(--text-muted); line-height: 1.5; max-width: 320px; margin: 0 auto 8px; }
-    .product-clarify { font-size: 12px; color: var(--text-muted); line-height: 1.5; max-width: 360px; margin: 0 auto; font-style: italic; }
-    .hero-phone { display: flex; flex-direction: column; align-items: center; gap: 24px; margin-top: 40px; }
-    .hero-phone-col { display: flex; flex-direction: column; align-items: center; gap: 14px; }
-    .hero-phone-clarify { max-width: 240px; text-align: center; }
-    .tx-phone { display: block; }
-
-    /* ── Phone shell ── */
-    .phone {
-      width: 240px; background: #1A1A2E; border-radius: 40px;
-      padding: 9px;
-      box-shadow: 0 32px 64px rgba(0,0,0,0.22), 0 0 0 1px rgba(0,0,0,0.3);
-    }
-    .phone-inner {
-      background: var(--bg); border-radius: 33px; overflow: hidden;
-      height: 500px; display: flex; flex-direction: column;
-    }
-    .phone-notch { height: 26px; background: #1A1A2E; display: flex; align-items: center; justify-content: center; }
-    .phone-notch-pill { width: 80px; height: 9px; background: #0d0d1a; border-radius: 999px; }
-    .phone-photo { display: block; width: 100%; border-radius: 33px; }
-    .mini-photo { display: block; width: 100%; border-radius: 26px; }
-
-    /* ── Phone UI ── */
-    .p-status { display: flex; justify-content: space-between; align-items: center; padding: 6px 14px 0; font-size: 11px; font-weight: 600; color: var(--text); }
-    .p-status-icons { display: flex; gap: 5px; align-items: center; }
-    .p-header { display: flex; align-items: center; justify-content: space-between; padding: 10px 14px 8px; background: var(--bg); border-bottom: 1px solid var(--border-lt); }
-    .p-header-title { font-size: 16px; font-weight: 600; color: var(--text); }
-    .p-body { flex: 1; overflow: hidden; padding: 14px 12px 8px; display: flex; flex-direction: column; text-align: left; }
-    .p-card {
-      background: white; border-radius: 14px; border-left-width: 4px; border-left-style: solid;
-      padding: 12px; margin-bottom: 9px;
-      display: flex; align-items: center; justify-content: space-between;
-      box-shadow: var(--shadow);
-    }
-    .p-card-left { display: flex; align-items: center; gap: 10px; }
-    .p-avatar { width: 34px; height: 34px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; color: white; flex-shrink: 0; }
-    .p-name { font-size: 14px; font-weight: 600; color: var(--text); }
-    .p-balance { font-size: 16px; font-weight: 700; font-variant-numeric: tabular-nums; }
-    .p-add-btn { border: 1.5px solid var(--navy); border-radius: var(--r-md); padding: 9px; text-align: center; font-size: 12px; font-weight: 600; color: var(--navy); margin-top: 2px; background: transparent; }
-    .p-tabbar { display: flex; background: white; border-top: 1px solid var(--border); padding: 5px 0 2px; flex-shrink: 0; }
-    .p-tab { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 3px 0; }
-    .p-tab-label { font-size: 10px; font-weight: 500; color: var(--text-muted); }
-    .p-tab.active .p-tab-label { color: var(--navy); font-weight: 600; }
-
-    /* ── Section common ── */
-    section { border-top: 1px solid var(--border-lt); }
-    .section-inner { max-width: 1100px; margin: 0 auto; padding: 52px 20px; }
-    .section-tag { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: var(--navy); text-transform: uppercase; margin-bottom: 12px; }
-    .section-h2 { font-size: 26px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 20px; }
-    .section-lede { font-size: 16px; color: var(--text-sec); line-height: 1.65; max-width: 620px; }
-
-    /* ── Trust strip ── */
-    .trust-strip { background: white; }
-    .trust-strip-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-    .trust-strip-card { background: var(--bg); border: 1px solid var(--border-lt); border-radius: var(--r-lg); padding: 16px; }
-    .trust-strip-card svg { width: 22px; height: 22px; color: var(--navy); margin-bottom: 8px; }
-    .trust-strip-card h3 { font-size: 14px; font-weight: 700; margin-bottom: 4px; letter-spacing: -0.01em; }
-    .trust-strip-card p { font-size: 13px; color: var(--text-sec); line-height: 1.45; }
-
-    /* ── Problem ── */
-    .problem { background: var(--bg); }
-    .problem .section-h2 { margin-bottom: 16px; }
-    .problem p { font-size: 16px; color: var(--text-sec); line-height: 1.65; margin-bottom: 16px; max-width: 640px; }
-    .problem p.bold { font-weight: 600; color: var(--text); }
-    .problem ul { list-style: none; margin-top: 8px; display: flex; flex-direction: column; gap: 8px; max-width: 640px; }
-    .problem ul li { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: var(--text); }
-    .problem ul li .check { color: var(--navy); font-weight: 700; flex-shrink: 0; }
-
-    /* ── How it works ── */
-    .how { background: var(--navy-light); }
-    .steps { display: grid; grid-template-columns: 1fr; gap: 14px; }
-    .step { background: white; border-radius: var(--r-lg); padding: 20px; box-shadow: var(--shadow); }
-    .step-n { font-family: ui-monospace, monospace; font-size: 12px; font-weight: 700; color: var(--navy); margin-bottom: 10px; }
-    .step h3 { font-size: 16px; font-weight: 700; margin-bottom: 6px; letter-spacing: -0.01em; }
-    .step p { font-size: 14px; color: var(--text-sec); line-height: 1.55; }
-
-    /* ── Feature sections ── */
-    .feature-sec { background: white; }
-    .feature-sec.alt { background: var(--bg); }
-    .feature-row { display: flex; flex-direction: column; gap: 28px; align-items: center; }
-    .feature-text { width: 100%; }
-    .feature-badge { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--amber); background: var(--amber-light); padding: 5px 10px; border-radius: var(--r-full); margin-bottom: 12px; }
-    .feature-eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: var(--navy); text-transform: uppercase; margin-bottom: 12px; }
-    .feature-text h2 { font-size: 24px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 12px; }
-    .feature-text p { font-size: 15px; color: var(--text-sec); line-height: 1.65; margin-bottom: 14px; max-width: 540px; }
-    .feature-text ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
-    .feature-text ul li { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: var(--text); }
-    .feature-text ul li .check { color: var(--navy); flex-shrink: 0; }
-    .feature-visual { display: flex; justify-content: center; align-items: center; }
-
-    /* ── Mini phone (used in feature sections) ── */
-    .mini-phone { background: #1A1A2E; border-radius: 32px; padding: 8px; box-shadow: 0 20px 40px rgba(0,0,0,0.18), 0 0 0 1px rgba(0,0,0,0.25); width: 220px; margin: 0 auto; }
-    .mini-inner { background: var(--bg); border-radius: 26px; overflow: hidden; height: 420px; display: flex; flex-direction: column; }
-    .mini-notch { height: 20px; background: #1A1A2E; display: flex; align-items: center; justify-content: center; }
-    .mini-notch-pill { width: 60px; height: 7px; background: #0d0d1a; border-radius: 999px; }
-    .mini-header { display: flex; align-items: center; justify-content: space-between; padding: 9px 12px 7px; background: var(--bg); border-bottom: 1px solid var(--border-lt); font-size: 13px; font-weight: 600; color: var(--text); }
-    .mini-body { padding: 10px; display: flex; flex-direction: column; gap: 7px; flex: 1; overflow: hidden; }
-    .mini-card { background: white; border-radius: 10px; border-left: 3px solid var(--navy); padding: 9px 10px; box-shadow: var(--shadow); }
-    .mini-card-row { display: flex; align-items: center; justify-content: space-between; }
-    .mini-label { font-size: 12px; font-weight: 600; color: var(--text); }
-    .mini-sub { font-size: 10px; color: var(--text-muted); margin-top: 2px; }
-    .mini-amount { font-size: 12px; font-weight: 700; color: var(--navy); font-variant-numeric: tabular-nums; }
-    .mini-pill { font-size: 10px; font-weight: 600; padding: 3px 8px; border-radius: var(--r-full); }
-    .mini-btn-sm { font-size: 10px; font-weight: 700; padding: 6px 10px; border-radius: var(--r-md); border: none; cursor: default; }
-
-    /* ── Screenshot placeholder slots ── */
-    .slot-inner { align-items: center; justify-content: center; }
-    .slot-label { padding: 24px; text-align: center; color: var(--text-muted); display: flex; flex-direction: column; align-items: center; gap: 10px; }
-    .slot-label svg { width: 28px; height: 28px; color: var(--text-muted); opacity: 0.6; }
-    .slot-label strong { display: block; font-size: 13px; color: var(--text-sec); font-weight: 600; line-height: 1.3; max-width: 160px; }
-    .slot-label .slot-path { font-size: 10px; font-family: ui-monospace, monospace; color: var(--text-muted); opacity: 0.7; margin-top: 4px; }
-
-    /* ── Privacy (dark) ── */
-    .privacy { background: var(--text); color: white; }
-    .privacy .section-tag { color: rgba(255,255,255,0.55); }
-    .privacy .section-h2 { color: white; margin-bottom: 14px; }
-    .privacy .section-lede { color: rgba(255,255,255,0.7); margin-bottom: 32px; max-width: 580px; }
-    .privacy-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; grid-auto-rows: 1fr; margin-bottom: 24px; }
-    .privacy-card { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: var(--r-md); padding: 14px; height: 100%; }
-    .privacy-card h4 { font-size: 13px; font-weight: 700; margin-bottom: 4px; }
-    .privacy-card p { font-size: 12px; color: rgba(255,255,255,0.6); line-height: 1.5; }
-    .clarify-box { background: rgba(53,116,232,0.12); border: 1px solid rgba(53,116,232,0.35); border-radius: var(--r-lg); padding: 18px 20px; margin-top: 8px; }
-    .clarify-box h4 { font-size: 14px; font-weight: 700; color: white; margin-bottom: 6px; }
-    .clarify-box p { font-size: 13px; color: rgba(255,255,255,0.75); line-height: 1.55; }
-
-    /* ── Comparison ── */
-    .compare { background: var(--bg); }
-    .compare-table { background: white; border-radius: var(--r-lg); overflow: hidden; border: 1px solid var(--border); margin-top: 8px; }
-    .compare-row { display: grid; grid-template-columns: 1fr 1fr; }
-    .compare-row + .compare-row { border-top: 1px solid var(--border-lt); }
-    .compare-row > div { padding: 14px 16px; font-size: 14px; }
-    .compare-row > div + div { border-left: 1px solid var(--border-lt); }
-    .compare-row.head > div { font-weight: 700; font-size: 13px; background: var(--navy-light); color: var(--navy); letter-spacing: 0.02em; }
-    .compare-row.head > div + div { background: var(--bg); color: var(--text-sec); }
-    .compare-row .col-fp { color: var(--text); font-weight: 500; }
-    .compare-row .col-other { color: var(--text-sec); }
-    .compare-close { font-size: 14px; color: var(--text-sec); line-height: 1.6; margin-top: 16px; max-width: 600px; }
-
-    /* ── Shared check icon ── */
-    .check { color: var(--success); font-weight: 700; flex-shrink: 0; }
-
-    /* ── Our other apps ── */
-    .other-apps { background: var(--card); border-block: 1px solid var(--border); scroll-margin-top: 60px; }
-    .other-apps-inner { max-width: 1100px; margin: 0 auto; padding: 44px 20px; }
-    .other-apps h2 { margin-bottom: 24px; }
-    .other-apps-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; list-style: none; }
-    .other-apps-grid > li { min-width: 0; }
-    .other-app-card { display: flex; align-items: flex-start; gap: 14px; height: 100%; padding: 18px; background: var(--bg); border: 1px solid var(--border); border-radius: var(--r-lg); color: var(--text); text-decoration: none; }
-    .other-app-card:hover { border-color: var(--navy); }
-    .other-app-card:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }
-    .other-app-card img { width: 48px; height: 48px; flex: 0 0 auto; border-radius: 11px; }
-    .other-app-copy { display: flex; flex-direction: column; flex: 1; min-width: 0; }
-    .other-app-copy h3 { font-size: 18px; font-weight: 700; line-height: 1.3; letter-spacing: -0.02em; margin-bottom: 8px; }
-    .other-app-copy p { font-size: 14px; line-height: 1.55; color: var(--text-sec); margin-bottom: 12px; }
-    .other-app-link { font-size: 14px; font-weight: 600; color: var(--navy); margin-top: auto; }
-    .other-app-card:hover .other-app-link { text-decoration: underline; text-underline-offset: 3px; }
-    @media (min-width: 768px) {
-      .other-apps-inner { padding: 52px 32px; }
-      .other-apps-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
-      .other-app-card { flex-direction: column; gap: 16px; padding: 22px; }
-      .other-app-card img { width: 56px; height: 56px; border-radius: 13px; }
-    }
-
-    /* ── FAQ ── */
-    .faq { background: var(--bg); }
-    .faq-list { display: flex; flex-direction: column; gap: 8px; }
-    .faq-list details { background: white; border: 1px solid var(--border); border-radius: var(--r-md); padding: 14px 16px; }
-    .faq-list details[open] { border-color: var(--navy); }
-    .faq-list summary { font-size: 15px; font-weight: 600; color: var(--text); cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-    .faq-list summary::-webkit-details-marker { display: none; }
-    .faq-list summary::after { content: "+"; font-size: 22px; font-weight: 400; color: var(--text-muted); flex-shrink: 0; line-height: 1; }
-    .faq-list details[open] summary::after { content: "−"; color: var(--navy); }
-    .faq-list details p { font-size: 14px; color: var(--text-sec); line-height: 1.6; margin-top: 10px; }
-
-    /* ── Footer CTA ── */
-    .footer-cta { background: white; text-align: center; }
-    .footer-cta h2 { font-size: 26px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; margin-bottom: 12px; }
-    .footer-cta p { font-size: 15px; color: var(--text-sec); margin: 0 auto 20px; line-height: 1.55; max-width: 520px; }
-    .footer-cta .trust-line { margin-bottom: 22px; }
-    .footer-cta .cta-row { margin-bottom: 12px; }
-
-    /* ── Footer ── */
-    footer { background: var(--text); color: rgba(255,255,255,0.6); padding: 40px 20px 28px; font-size: 13px; }
-    .footer-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr; gap: 28px; }
-    .footer-col h5 { font-size: 14px; font-weight: 700; color: white; margin-bottom: 10px; letter-spacing: -0.01em; }
-    .footer-col p { line-height: 1.55; }
-    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
-    .footer-col ul a { color: rgba(255,255,255,0.65); }
-    .footer-col ul a:hover { color: white; }
-    .footer-facebook { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; color: rgba(255,255,255,0.75); font-weight: 600; line-height: 1.3; }
-    .footer-facebook:hover { color: white; }
-    .footer-facebook img { width: 22px; height: 22px; flex: 0 0 auto; }
-    .footer-legal { max-width: 1100px; margin: 28px auto 0; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 11px; color: rgba(255,255,255,0.45); line-height: 1.55; }
-
-    /* ── Tablet: 600px+ ── */
-    @media (min-width: 600px) {
-      .trust-strip-grid { grid-template-columns: repeat(4, 1fr); }
-      .steps { grid-template-columns: 1fr 1fr; }
-      .privacy-grid { grid-template-columns: repeat(3, 1fr); }
-      .footer-grid { grid-template-columns: 2fr 1fr 1.2fr 1.5fr; gap: 40px; }
-      .section-h2 { font-size: 30px; }
-      .hero h1 { font-size: 38px; }
-    }
-
-    /* ── Desktop: 900px+ ── */
-    @media (min-width: 900px) {
-      nav { padding: 0 32px; height: 60px; }
-      .nav-links { display: flex; gap: 28px; font-size: 14px; font-weight: 500; color: var(--text-sec); }
-      .nav-links a:hover { color: var(--text); }
-
-      .hero { padding: 72px 32px 80px; display: grid; grid-template-columns: 1fr auto; gap: 56px; align-items: center; text-align: left; }
-      .hero > div:first-child { max-width: 560px; }
-      .hero h1 { font-size: 46px; letter-spacing: -0.03em; }
-      .hero p { font-size: 17px; }
-      .cta-row { justify-content: flex-start; }
-      .trust-line { margin: 0 0 8px; max-width: none; }
-      .product-clarify { margin: 0; max-width: 540px; }
-      .hero-phone { flex-direction: row; gap: 20px; align-items: flex-start; justify-content: flex-start; margin-top: 0; }
-      .phone { width: 240px; flex-shrink: 0; }
-      .phone-inner { height: 480px; }
-
-      .section-inner { padding: 72px 32px; }
-      .section-h2 { font-size: 34px; margin-bottom: 24px; }
-      .problem .section-h2 { font-size: 38px; margin-bottom: 18px; }
-      .problem p { font-size: 17px; }
-
-      .steps { grid-template-columns: repeat(5, 1fr); gap: 18px; }
-
-      .feature-row { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
-      .feature-row.flip { direction: rtl; }
-      .feature-row.flip > * { direction: ltr; }
-      .feature-text h2 { font-size: 28px; }
-      .feature-text p { font-size: 16px; }
-      .feature-text ul li { font-size: 15px; }
-
-      .mini-phone { width: 240px; }
-      .mini-inner { height: 460px; }
-
-      .footer-cta h2 { font-size: 36px; }
-    }
-  </style>
-  <link rel="stylesheet" href="/comparison-links.css" />
+  ]
+}
+</script>
+<link rel="stylesheet" href="/home.css">
+<script defer src="/home.js"></script>
 </head>
 <body>
-
-<!-- ════════════════════════════════════════════════════════════ -->
-<!-- 1. NAV                                                       -->
-<!-- ════════════════════════════════════════════════════════════ -->
-<nav>
-  <div class="nav-brand">
-    <img src="/app-icon-small.png" alt="FamilyPocket icon" />
-    <span>Family<b>Pocket</b></span>
-  </div>
-  <div class="nav-links">
-      <a href="/articles/compare-pocket-money-apps/">Compare apps</a>
-    <a href="#how">How it works</a>
-    <a href="#faq">FAQ</a>
-    <a href="/articles/">Articles</a>
-  </div>
-  <a href="#" class="nav-cta">Get the app →</a>
-</nav>
-
-<!-- ════════════════════════════════════════════════════════════ -->
-<!-- 2. HERO                                                      -->
-<!-- ════════════════════════════════════════════════════════════ -->
-<div class="hero">
-  <div>
-    <div class="hero-tag">Pocket money tracker for families</div>
-    <h1>Pocket money tracking <em>before kid banking.</em></h1>
-    <p>FamilyPocket helps parents track kids’ allowance and pocket money in one place. Keep track of balances, spending, wishlists and jobs—without kid bank accounts, debit cards or kid logins.</p>
-    <div class="cta-row">
-      <div class="badge-row">
-        <a href="https://apps.apple.com/app/familypocket-pocket-money/id6764750428" class="btn-appstore">
-          <img src="/images/app-store-badge.svg" alt="Download on the App Store" height="36">
-        </a>
-        <a href="https://play.google.com/store/apps/details?id=com.familypocket.app" class="btn-googleplay">
-          <img src="/images/google-play-badge.png" alt="Get it on Google Play" height="36">
-        </a>
-      </div>
-      <a href="#how" class="btn-secondary-link">See how it works →</a>
-    </div>
-    <a class="hero-facebook" href="https://www.facebook.com/profile.php?id=61593134020857" target="_blank" rel="noopener noreferrer">
-      <img src="/facebook-icon.svg" alt="" />
-      <span>Follow our apps on Facebook</span>
-    </a>
-    <div class="trust-line">No kid email. No debit card. No real money held. No ads. Parents stay in control.</div>
+<main id="top">
+  <div class="bar">
+    <header class="wrap">
+      <a class="brand" href="#top"><img width="216" height="216" style="height:auto" src="/media/icon.webp" alt="">FamilyPocket</a>
+      <nav>
+        <a href="#how">How it works</a>
+        <a href="#leo">Kids View</a>
+        <a href="/articles/compare-pocket-money-apps/#matrix">Compare apps</a>
+        <a href="#plan">What’s free?</a>
+      </nav>
+      <a class="free-link" href="#get">What’s free?</a>
+      <a class="get" href="#get" aria-haspopup="dialog">Get the app <span aria-hidden="true">↓</span></a>
+    </header>
   </div>
 
-  <div class="hero-phone">
-    <!-- Phone 1: Family balances screen ─────────────────────────── -->
-    <div class="phone">
-      <img class="phone-photo" src="/screenshots/family-balances.png" alt="FamilyPocket - every kid's balance in one view" />
-    </div>
-
-    <!-- Phone 2: Child balance / history screen ─────────────────── -->
-    <div class="hero-phone-col">
-      <div class="phone tx-phone">
-        <img class="phone-photo" src="/screenshots/child-balance-history.png" alt="A kid's balance with recent pocket money history" />
-      </div>
-      <div class="product-clarify hero-phone-clarify">FamilyPocket is a tracking tool. It does not hold money, move money or issue cards.</div>
-    </div>
-  </div>
-</div>
-
-<!-- ════════════════════════════════════════════════════════════ -->
-<!-- 3. TRUST STRIP                                               -->
-<!-- ════════════════════════════════════════════════════════════ -->
-<section class="trust-strip">
-  <div class="section-inner">
-    <div class="trust-strip-grid">
-      <div class="trust-strip-card">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="13" rx="2"/><path d="M2 11h20"/><path d="M5 7l14 12" stroke="#EF4444"/></svg>
-        <h3>No debit cards</h3>
-        <p>FamilyPocket does not issue cards or connect kids to spending accounts.</p>
-      </div>
-      <div class="trust-strip-card">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V10l9-6 9 6v11"/><path d="M9 21V13h6v8"/><path d="M4 4l16 16" stroke="#EF4444"/></svg>
-        <h3>No kid bank accounts</h3>
-        <p>Track pocket money without opening or managing a kid bank account.</p>
-      </div>
-      <div class="trust-strip-card">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M4.93 4.93l14.14 14.14" stroke="#EF4444"/></svg>
-        <h3>No ads</h3>
-        <p>FamilyPocket is ad-free. No advertising to parents or kids.</p>
-      </div>
-      <div class="trust-strip-card">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-12V5l-8-3-8 3v5c0 8 8 12 8 12z"/></svg>
-        <h3>Parents stay in control</h3>
-        <p>Parents manage balances, allowance, jobs and household access.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ════════════════════════════════════════════════════════════ -->
-<!-- 4. PROBLEM                                                   -->
-<!-- ════════════════════════════════════════════════════════════ -->
-<section class="problem" id="problem">
-  <div class="section-inner">
-    <div class="section-tag">The everyday problem</div>
-    <h2 class="section-h2">Still tracking pocket money in your head?</h2>
-    <p>Pocket money starts simple. Then someone gets birthday money, spends a few dollars at the shops, saves for something special, completes a job, and suddenly no one is quite sure what the balance should be.</p>
-    <p class="bold">FamilyPocket gives your family one clear place to track it - without turning pocket money into kid banking.</p>
-    <ul>
-      <li><span class="check">✓</span> See each kid's balance at a glance</li>
-      <li><span class="check">✓</span> Add money for pocket money, gifts or rewards</li>
-      <li><span class="check">✓</span> Record spending when they use their money</li>
-      <li><span class="check">✓</span> Keep a clear history</li>
-      <li><span class="check">✓</span> Show wishlist progress</li>
-    </ul>
-  </div>
-</section>
-
-<!-- ════════════════════════════════════════════════════════════ -->
-<!-- 5. HOW IT WORKS                                              -->
-<!-- ════════════════════════════════════════════════════════════ -->
-<section class="how" id="how">
-  <div class="section-inner">
-    <div class="section-tag">How it works</div>
-    <h2 class="section-h2">Start with tracking. Grow into the full family routine.</h2>
-    <p class="section-lede" style="margin-bottom:28px;">Track pocket money in minutes, then bring in kid devices, automatic allowance and jobs whenever your family is ready - it's all part of the app.</p>
-    <div class="steps">
-      <div class="step">
-        <div class="step-n">01</div>
-        <h3>Add your kids</h3>
-        <p>Create a simple profile for each kid. Use a name, nickname or label - whatever works for your family.</p>
-      </div>
-      <div class="step">
-        <div class="step-n">02</div>
-        <h3>Track balances</h3>
-        <p>Add money, add a weekly allowance, record spending, and see each kid's pocket money balance in one place.</p>
-      </div>
-      <div class="step">
-        <div class="step-n">03</div>
-        <h3>Add wishlists</h3>
-        <p>Add items kids are saving for so they can see what they have and how much more they need.</p>
-      </div>
-      <div class="step">
-        <div class="step-n">04</div>
-        <h3>Add a kid device</h3>
-        <p>Join a kid's old phone or tablet with a code. From there they can see their balance, claim jobs, add wishlist items - no kid login needed.</p>
-      </div>
-      <div class="step">
-        <div class="step-n">05</div>
-        <h3>Claim and approve jobs</h3>
-        <p>Post jobs for your kids. They claim one on their device when it's done, you approve, and the money is added to their balance.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ════════════════════════════════════════════════════════════ -->
-<!-- 7. FEATURE: BALANCES                                         -->
-<!-- ════════════════════════════════════════════════════════════ -->
-<section class="feature-sec alt" id="balances">
-  <div class="section-inner">
-    <div class="feature-row">
-      <div class="feature-text">
-        <div class="feature-eyebrow">Balances</div>
-        <h2>See every kid's pocket money clearly.</h2>
-        <p>FamilyPocket keeps each kid's balance in one simple view. Add money when they receive pocket money, birthday money or rewards. Record spending when they buy something or when you pay for something on their behalf.</p>
-        <ul>
-          <li><span class="check">✓</span> See each kid's balance at a glance</li>
-          <li><span class="check">✓</span> Add money or record spending in seconds</li>
-          <li><span class="check">✓</span> Keep a clear transaction history</li>
-        </ul>
-      </div>
-      <div class="feature-visual">
-        <div class="mini-phone">
-          <img class="mini-photo" src="/screenshots/family-balances.png" alt="Every kid's pocket money balance in one view" />
+  <section class="sky">
+    <div class="wrap hero">
+      <div class="intro">
+        <h1>Pocket money<br> tracking <em>before<br> kid banking.<span class="rays" aria-hidden="true"><i></i></span></em></h1>
+        <p><strong>Your phone is all you need.</strong> You see all the kids’ balances. They can check their own on a shared device.</p>
+        <div class="positioning">Pocket money the whole family can see.</div>
+        <div class="reassure">You look after the money. No cards. No kid logins. No ads.</div>
+        <div class="stores">
+          <a href="https://apps.apple.com/app/familypocket-pocket-money/id6764750428"><img style="aspect-ratio:119.664/40" src="/images/app-store-badge.svg" alt="Download on the App Store"></a>
+          <a href="https://play.google.com/store/apps/details?id=com.familypocket.app"><img style="aspect-ratio:564/168" src="/images/google-play-badge.png" alt="Get it on Google Play"></a>
+        </div>
+        <div class="actions">
+          <button id="play"><span class="play" aria-hidden="true"></span> Watch FamilyPocket <small>30 sec</small></button>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- ════════════════════════════════════════════════════════════ -->
-<!-- 8. FEATURE: WISHLIST                                         -->
-<!-- ════════════════════════════════════════════════════════════ -->
-<section class="feature-sec" id="wishlist">
-  <div class="section-inner">
-    <div class="feature-row flip">
-      <div class="feature-text">
-        <div class="feature-eyebrow">Wishlist</div>
-        <h2>Show what they're saving for.</h2>
-        <p>Wishlists help kids see what something costs, what they have and how much more they need.</p>
-        <ul>
-          <li><span class="check">✓</span> Add wishlist items</li>
-          <li><span class="check">✓</span> Show progress towards the cost</li>
-          <li><span class="check">✓</span> See when they are ready to buy</li>
-        </ul>
-      </div>
-      <div class="feature-visual">
-        <div class="mini-phone">
-          <img class="mini-photo" src="/screenshots/wishlist.png" alt="A kid's wishlist with savings progress" />
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ════════════════════════════════════════════════════════════ -->
-<!-- 9. FEATURE: ALLOWANCE (Family Plan)                          -->
-<!-- ════════════════════════════════════════════════════════════ -->
-<section class="feature-sec alt" id="allowance">
-  <div class="section-inner">
-    <div class="feature-row">
-      <div class="feature-text">
-        <div class="feature-eyebrow">Allowance</div>
-        <h2>Set allowance on repeat.</h2>
-        <p>Weekly allowance can be added to each kid's FamilyPocket balance automatically while allowance is active.</p>
-        <ul>
-          <li><span class="check">✓</span> Set each kid's weekly allowance</li>
-          <li><span class="check">✓</span> Skip the next allowance when needed</li>
-          <li><span class="check">✓</span> No money is moved by the app</li>
-        </ul>
-      </div>
-      <div class="feature-visual">
-        <div class="mini-phone">
-          <img class="mini-photo" src="/screenshots/edit-kid-allowance.png" alt="Setting a kid's weekly allowance" />
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ════════════════════════════════════════════════════════════ -->
-<!-- 10. FEATURE: KID DEVICE ACCESS                               -->
-<!-- ════════════════════════════════════════════════════════════ -->
-<section class="feature-sec" id="kid-device">
-  <div class="section-inner">
-    <div class="feature-row flip">
-      <div class="feature-text">
-        <div class="feature-eyebrow">Multiple Devices</div>
-        <h2>Let kids see their progress without giving them a login.</h2>
-        <p>Hand a kid an old phone - Android or iPhone - and join it to your household with a code. Kids see their balance, wishlist and jobs, and can claim jobs, without an email address or separate sign-up.</p>
-        <ul>
-          <li><span class="check">✓</span> Add a kid device with a join code</li>
-          <li><span class="check">✓</span> Add a second parent device</li>
-          <li><span class="check">✓</span> Kids can view balances, transactions, wishlists and claim jobs</li>
-          <li><span class="check">✓</span> Parents stay in control</li>
-        </ul>
-      </div>
-      <div class="feature-visual">
-        <div class="mini-phone">
-          <img class="mini-photo" src="/screenshots/kid-pod-summary.png" alt="Kid's device view: balance, wishlist, jobs" />
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ════════════════════════════════════════════════════════════ -->
-<!-- 11. FEATURE: JOBS                                            -->
-<!-- ════════════════════════════════════════════════════════════ -->
-<section class="feature-sec alt" id="jobs">
-  <div class="section-inner">
-    <div class="feature-row">
-      <div class="feature-text">
-        <div class="feature-eyebrow">Jobs &amp; Chores</div>
-        <h2>Create jobs kids can claim.</h2>
-        <p>Once a kid has a joined device, parents create jobs, kids claim them on their device, and parents approve before money is added.</p>
-        <ul>
-          <li><span class="check">✓</span> Create one-off or repeating jobs</li>
-          <li><span class="check">✓</span> Kids claim jobs from their own joined device</li>
-          <li><span class="check">✓</span> Parents approve or decline claims</li>
-          <li><span class="check">✓</span> Money is added only after approval</li>
-        </ul>
-      </div>
-      <div class="feature-visual">
-        <div class="mini-phone">
-          <img class="mini-photo" src="/screenshots/parent-approval.png" alt="Parent approving job claims" />
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ════════════════════════════════════════════════════════════ -->
-<!-- 12. PRIVACY AND TRUST                                        -->
-<!-- ════════════════════════════════════════════════════════════ -->
-<section class="privacy" id="privacy">
-  <div class="section-inner">
-    <div class="section-tag">Privacy and trust</div>
-    <h2 class="section-h2">Private by design. Parent-controlled by default.</h2>
-    <p class="section-lede">FamilyPocket is designed for families who want less complexity, not more. It does not issue debit cards, hold money, move money, show ads or require kid bank accounts. Kids do not need email addresses or separate sign-ups.</p>
-    <div class="privacy-grid">
-      <div class="privacy-card">
-        <h4>No kid email</h4>
-        <p>Kids can be added using names, nicknames or labels. No kid email address is required.</p>
-      </div>
-      <div class="privacy-card">
-        <h4>No debit card</h4>
-        <p>FamilyPocket does not issue cards or connect kids to spending cards.</p>
-      </div>
-      <div class="privacy-card">
-        <h4>No real money held</h4>
-        <p>FamilyPocket tracks balances agreed within your family. It does not hold or move money.</p>
-      </div>
-      <div class="privacy-card">
-        <h4>No ads</h4>
-        <p>FamilyPocket is ad-free. It is funded through the optional Family Plan subscription.</p>
-      </div>
-      <div class="privacy-card">
-        <h4>Parent-controlled</h4>
-        <p>Parents manage balances, jobs, allowance and access.</p>
-      </div>
-      <div class="privacy-card">
-        <h4>A tracking tool, not a bank</h4>
-        <p>FamilyPocket records pocket money balances for your family. It does not provide banking, payment, wallet or stored-value services.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ════════════════════════════════════════════════════════════ -->
-<!-- 13. COMPARISON                                               -->
-<!-- ════════════════════════════════════════════════════════════ -->
-<section class="compare" id="compare" aria-labelledby="compare-heading">
-  <div class="section-inner compare-intro-grid">
-    <div>
-      <div class="section-tag">Why FamilyPocket</div>
-      <h2 class="section-h2" id="compare-heading">Compare pocket money apps</h2>
-      <p class="section-lede">Some apps track money parents keep. Others give kids a spending card. Compare FamilyPocket with Greenlight, GoHenry, Spriggy, SquareOne and other kids’ pocket money apps—including free limits, jobs, family access and payment models.</p>
-      <a class="comparison-action" href="/articles/compare-pocket-money-apps/#matrix">Compare pocket money apps →</a>
-    </div>
-    <aside class="founder-teaser" aria-labelledby="founder-heading">
-      <div class="section-tag">From the founder</div>
-      <h3 id="founder-heading">Why FamilyPocket exists</h3>
-      <p>We started with a whiteboard and wanted shared pocket-money tracking without opening bank accounts for the kids. Here’s why I built FamilyPocket, and the choices behind its design, features and price.</p>
-      <a href="/articles/why-familypocket-exists/">Read why we built FamilyPocket →</a>
-    </aside>
-  </div>
-</section>
-
-
-<!-- ── Our other apps ── -->
-<section class="other-apps" id="other-apps" aria-labelledby="other-apps-heading">
-  <div class="other-apps-inner">
-    <h2 class="section-h2" id="other-apps-heading">Our other apps</h2>
-    <ul class="other-apps-grid">
-      <li>
-        <a class="other-app-card" href="https://www.familymeals.co.nz/">
-          <img src="/images/other-apps/familymeals.png" alt="" width="128" height="128" loading="lazy" decoding="async">
-          <div class="other-app-copy">
-            <h3>FamilyMeals</h3>
-            <p>Plan dinners together, vote on meals and build a shared shopping list from the week’s plan.</p>
-            <span class="other-app-link">Learn more <span aria-hidden="true">→</span></span>
+      <div class="showcase">
+        <div class="art both" id="views">
+          <div class="orb"><b></b></div><i class="star a"></i><i class="star b"></i><i class="star c"></i>
+          <div class="device one"><span>You</span>
+            <button type="button" class="screen" data-large aria-label="Enlarge FamilyPocket parent view with Ava’s $56.00 and Leo’s $86.01 balances"><img fetchpriority="high" width="1320" height="2868" src="/media/parent-home.webp" alt="FamilyPocket parent view with Ava’s $56.00 and Leo’s $86.01 balances"></button>
           </div>
-        </a>
-      </li>
-      <li>
-        <a class="other-app-card" href="https://www.dayssince.co.nz/">
-          <img src="/images/other-apps/days-since.png" alt="" width="128" height="128" loading="lazy" decoding="async">
-          <div class="other-app-copy">
-            <h3>Time Since</h3>
-            <p>Remember when you last did something and count down to birthdays, holidays and other dates.</p>
-            <span class="other-app-link">Learn more <span aria-hidden="true">→</span></span>
+          <div class="device two"><span>Leo <small>Optional Kids View</small></span>
+            <button type="button" class="screen" data-large aria-label="Enlarge Leo’s Kids View with the same $86.01 balance, recent transactions and jobs"><img fetchpriority="high" width="1320" height="2868" src="/media/kids-home.webp" alt="Leo’s Kids View with the same $86.01 balance, recent transactions and jobs"></button>
           </div>
-        </a>
-      </li>
-      <li>
-        <a class="other-app-card" href="https://www.familykeepsake.app/">
-          <img src="/images/other-apps/familykeepsake.png" alt="" width="128" height="128" loading="lazy" decoding="async">
-          <div class="other-app-copy">
-            <h3>FamilyKeepsake</h3>
-            <p>Save and organise kids’ artwork, certificates and creations in your family’s own iCloud.</p>
-            <span class="other-app-link">Learn more <span aria-hidden="true">→</span></span>
-          </div>
-        </a>
-      </li>
-    </ul>
-  </div>
-</section>
+          <img decoding="async" class="prop board" src="/media/board.webp" alt="">
+        </div>
+        <p class="enlargeHint">Select either screen to enlarge</p>
+      </div>
+    </div>
+    <svg class="wave ice" aria-hidden="true" viewBox="0 0 1440 144" preserveAspectRatio="none">
+    <path opacity=".19" d="M0 9 Q470 211 959 76 T1610 53 V150 H0Z"/>
+    <path opacity=".42" d="M0 31 C525 241 957 -55 1440 27 V150 H0Z"/>
+    <path d="M0 49 C510 241 969 -19 1440 40 V150 H0Z"/>
+    <path fill="none" stroke="currentColor" stroke-opacity=".65" stroke-width="1.5" d="M0 14 C500 260 985 -71 1440 13"/></svg>
+  </section>
 
-<!-- ════════════════════════════════════════════════════════════ -->
-<!-- 15. FAQ                                                      -->
-<!-- ════════════════════════════════════════════════════════════ -->
-<section class="faq" id="faq">
-  <div class="section-inner">
-    <div class="section-tag">FAQ</div>
-    <h2 class="section-h2">Pocket money app FAQs</h2>
-    <div class="faq-list" style="margin-top:24px;">
-      <details>
-        <summary>Is FamilyPocket a bank account?</summary>
-        <p>No. FamilyPocket is a pocket money tracker. It does not hold money, issue cards or move funds.</p>
-      </details>
-      <details>
-        <summary>Does FamilyPocket hold real money?</summary>
-        <p>No. FamilyPocket does not hold, store, move or manage real money. It records pocket money balances agreed within your family.</p>
-      </details>
-      <details>
-        <summary>Does my kid need an account?</summary>
-        <p>No. Kids do not need separate accounts, emails or sign-ups. Parents can add kids using names, nicknames or labels.</p>
-      </details>
-      <details>
-        <summary>Is there advertising?</summary>
-        <p>No. FamilyPocket is ad-free. It does not show ads to parents or kids.</p>
-      </details>
-      <details>
-        <summary>Can kids use FamilyPocket on their own device?</summary>
-        <p>Yes. Hand a kid any spare phone - Android or iPhone - and join it to your household with a code. No kid email or sign-up is needed.</p>
-      </details>
-      <details>
-        <summary>How do jobs work?</summary>
-        <p>Parents create jobs in the app. Once a kid has joined their own device with a code, they can claim a job when it's done - and money is only added after a parent approves. Jobs can be one-off or repeating, and you choose which kids can claim each one.</p>
-      </details>
-      <details>
-        <summary>How do I edit or delete something?</summary>
-        <p>Swipe left on a card to reveal its actions, then tap Edit or Delete. This works for jobs, wishlist items on parent and kid devices, and selected cards in Settings: the family name and your name can be edited, while kids can be edited or deleted.</p>
-        <p>If a job has a claim waiting for review, approve or decline the claim first. You’ll still be asked to confirm before anything is deleted.</p>
-      </details>
-      <details>
-        <summary>Is FamilyPocket free?</summary>
-        <p>Yes - FamilyPocket is free to use, including kid devices, allowance and jobs. An optional Family Plan keeps everything running without limits for busy households.</p>
+  <section class="problem-intro" aria-labelledby="remember">
+    <div class="wrap">
+      <h2 id="remember">Still tracking pocket money <em>in your head?</em></h2>
+      <p>A bit of birthday money, a job you agreed to pay for, a few dollars spent at the shops. Suddenly no one’s quite sure how much is left.</p>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap easy">
+      <div class="simple" id="balances">
+        <div class="eyebrow">Start with tracking</div>
+        <h2>“Can you take it off<br> <em>my pocket money?”</em></h2>
+        <div class="choices" role="group" aria-label="Ways to use FamilyPocket on one phone">
+          <button aria-pressed="true"><img loading="lazy" decoding="async" src="/media/coin.webp" alt="">As you go</button>
+          <button id="allowance" aria-pressed="false"><img loading="lazy" decoding="async" src="/media/calendar.webp" alt="">Allowance</button>
+          <button id="jobs" aria-pressed="false"><img loading="lazy" decoding="async" src="/media/dish.webp" alt="">Jobs</button>
+        </div>
+        <div class="parentCopy" aria-live="polite">
+          <article>
+            <p>Ava’s earned 50¢ for making her bed. You pay $3 for her at the school fair. Record it once and you can both see what’s left.</p>
+          </article>
+          <article hidden>
+            <p>Set a weekly allowance for each child. FamilyPocket automatically adds $5 to Ava’s balance each week. You can skip the next one too.</p>
+          </article>
+          <article hidden>
+            <p>Agree on what a job is worth and choose who can do it. When it’s done, tap Pay on your phone to add it to their balance. No money changes hands in the app.</p>
+          </article>
+        </div>
+      </div>
+      <div class="phoneStage">
+        <div class="sun"></div>
+        <div class="ticket" aria-hidden="true"><span>★ SCHOOL FAIR ★</span><b>$3</b>
+        </div>
+        <img loading="lazy" decoding="async" class="prop activity" src="/media/calendar.webp" alt="" hidden>
+        <button type="button" class="screen entry" data-large aria-label="Enlarge Ava’s balance before the school fair"><img loading="lazy" decoding="async" src="/media/ava-balance.webp" alt="Ava’s balance before the school fair"></button>
+      </div>
+      <div class="exampleActions">
+        <div class="guide" aria-live="polite">
+          <div class="progress" aria-hidden="true"><i></i><i></i><i></i></div><strong id="instruction">Ava has $56.50</strong>
+          <p id="tip">On your phone, start with + Entry beside Ava’s balance.</p>
+        </div>
+        <div class="try">
+          <button id="advance">See the $3 entry →</button>
+          <button class="zoom" data-entry>Enlarge screen</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="leo">
+    <div class="wrap story">
+      <div class="words" id="wishlist">
+        <div class="eyebrow">Parents stay in control. Kids get visibility.</div>
+        <h2>“Have I got enough<br> for the <em>skateboard?”</em></h2>
+        <p>When the kids are ready, link a spare phone or tablet. Leo can see he’s 99 cents short of the $87 skateboard on his wishlist and find a job to earn the difference.</p>
+        <div class="steps" role="group" aria-label="Follow Leo’s $2 job">
+          <button aria-pressed="true"><b>1</b><span>Leo waters the garden<small>He can see what he’ll earn and claim the $2 job when he’s done.</small></span></button>
+          <button aria-pressed="false"><b>2</b><span>You check the job<small>Approve or decline each claim separately. Leo’s balance stays at $86.01 until you approve his.</small></span></button>
+          <button aria-pressed="false"><b>3</b><span>Leo sees the $2 come in<small>His transaction history shows the garden job. Now he’s got $88.01.</small></span></button>
+          <button aria-pressed="false"><b>4</b><span>He checks his wishlist<small>He can keep saving or buy the skateboard and have $1.01 left.</small></span></button>
+        </div>
+      </div>
+      <div class="scene" data-step="0"><span class="role" id="jobRole" aria-live="polite">Leo’s Kids View</span>
+        <div class="orbit"></div>
+        <div class="answer" aria-live="polite"><span id="caption">Leo’s balance</span><strong id="amount">$86.01</strong>
+        </div>
+        <button type="button" class="screen demo" data-large aria-label="Enlarge Kids View with Water the garden available for $2"><img loading="lazy" decoding="async" src="/media/kids-jobs.webp" alt="Kids View with Water the garden available for $2"></button>
+        <img loading="lazy" decoding="async" class="prop changing" src="/media/can.webp" alt="">
+        <i class="star"></i>
+      </div>
+      <div class="controls">
+        <div class="step-note" aria-live="polite" aria-atomic="true"><span id="stepIndex">1 of 4</span>
+          <div><strong id="stepName">Leo waters the garden</strong>
+            <p id="stepText">He can see what he’ll earn and claim the $2 job when he’s done.</p>
+          </div>
+        </div>
+        <button id="next">See the parent view →</button>
+        <button data-zoom class="zoom">Enlarge screen</button>
+      </div>
+    </div>
+    <div class="wrap idea-wrap">
+      <details class="suggestion">
+        <summary><span class="initial" aria-hidden="true">L</span><span><strong>“Could I earn $2 for sweeping the porch?”</strong><span>Kids can suggest a job and what they think it’s worth. You decide whether to add it.</span></span></summary>
+        <div class="idea-proof">
+          <div>
+            <h3>Leo suggests it</h3>
+            <p>His idea stays in My Suggestions while he waits for your answer.</p>
+            <button class="screen" data-large aria-label="Enlarge Leo’s suggested job"><img loading="lazy" src="/media/kids-jobs.webp" alt="Leo’s My Suggestions shows Sweep the porch, $2, waiting for parent"></button>
+          </div>
+          <div>
+            <h3>You decide</h3>
+            <p>Review the job and price. Adding it gives Leo a chance to earn the $2.</p>
+            <button class="screen" data-large aria-label="Enlarge the parent’s suggested jobs"><img loading="lazy" src="/media/parent-suggestions.webp" alt="Parent Jobs shows Leo’s $2 suggestion with a Review button"></button>
+          </div>
+        </div>
       </details>
     </div>
-  </div>
-</section>
+    <svg class="wave ocean" aria-hidden="true" viewBox="0 0 1440 144" preserveAspectRatio="none">
+    <path opacity=".19" d="M0 9 Q470 211 959 76 T1610 53 V150 H0Z"/>
+    <path opacity=".42" d="M0 31 C525 241 957 -55 1440 27 V150 H0Z"/>
+    <path d="M0 49 C510 241 969 -19 1440 40 V150 H0Z"/>
+    <path fill="none" stroke="currentColor" stroke-opacity=".65" stroke-width="1.5" d="M0 14 C500 260 985 -71 1440 13"/></svg>
+  </section>
 
-<!-- ════════════════════════════════════════════════════════════ -->
-<!-- 16. FINAL CTA                                                -->
-<!-- ════════════════════════════════════════════════════════════ -->
-<section class="footer-cta">
-  <div class="section-inner">
-    <h2>Make pocket money simple before kid banking starts.</h2>
-    <p>Track balances, spending, wishlists, allowance and jobs in one parent-controlled family app.</p>
-    <div class="trust-line" style="margin: 0 auto 22px;">No kid email. No debit card. No real money held. No ads.</div>
-    <div class="cta-row" style="justify-content:center;">
-      <a href="https://apps.apple.com/app/familypocket-pocket-money/id6764750428" class="btn-appstore">
-        <img src="/images/app-store-badge.svg" alt="Download on the App Store" height="40">
-      </a>
-      <a href="https://play.google.com/store/apps/details?id=com.familypocket.app" class="btn-googleplay">
-        <img src="/images/google-play-badge.png" alt="Get it on Google Play" height="40">
-      </a>
-      <a href="#how" class="btn-secondary-link">See how it works →</a>
+  <section id="family">
+    <div class="wrap">
+      <div class="center" id="kid-device">
+        <h2>“Do we each need <em>our own phone?”</em></h2>
+        <p>No. The kids can use their own device or share an old phone or tablet. Link it with your household invite code and each child just taps their name.</p>
+        <p class="sharing">No email or sign-up for the kids.</p>
+      </div>
+      <div class="familyset">
+        <div class="house"><span class="role" id="padRole" aria-live="polite">Mia’s Kids View</span>
+          <div class="rings"></div>
+          <button type="button" class="screen tablet" data-large aria-label="Enlarge Mia’s Kids View on iPad with her balance, transactions and wishlist"><img loading="lazy" decoding="async" src="/media/mia-ipad.webp" alt="Mia’s Kids View on iPad with her balance, transactions and wishlist"></button>
+          <button type="button" class="screen picker" data-large aria-label="Enlarge Who’s using this? Ava, Leo and Mia on a shared phone"><img loading="lazy" decoding="async" src="/media/choose-child.webp" alt="Who’s using this? Ava, Leo and Mia on a shared phone"></button>
+          <img loading="lazy" decoding="async" class="prop keepsake" src="/media/cake.webp" alt="">
+        </div>
+        <div class="familytext">
+          <div class="kids" role="group" aria-label="Explore Kids View with Leo or Mia">
+            <button aria-pressed="false"><b>L</b>Leo</button>
+            <button aria-pressed="true"><b>M</b>Mia</button>
+          </div>
+          <div class="examples" aria-live="polite">
+            <article hidden>
+              <h3>“What about the telescope?”</h3>
+              <p>Leo has enough for his skateboard. He can also see he’s $40.99 short of a telescope. He gets to decide whether to keep saving.</p>
+            </article>
+            <article>
+              <h3>“Did you add my birthday money?”</h3>
+              <p>Mia can see the $5 you added and the $2 she spent on stickers. She’s got $15.50 left.</p>
+            </article>
+          </div>
+          <button class="zoom" data-pad>Enlarge iPad screen</button>
+        </div>
+      </div>
+      <div class="sync">
+        <div class="sync-title"><svg aria-hidden="true" viewBox="0 0 50 44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="10" width="16" height="31" rx="3"/><rect x="24" y="3" width="23" height="38" rx="4"/><path d="M30 21l4 4 8-9M9 36h2m22 0h5"/></svg>
+          <h3>One shared pocket money record.</h3>
+        </div>
+        <p>Synced across your family’s devices. If one parent records a purchase, the other can see it too. Sharing is free on iPhone, iPad and Android.</p>
+      </div>
     </div>
-    <p class="product-clarify" style="margin: 16px auto 0;">FamilyPocket is a tracking tool. It does not hold money, move money or issue cards.</p>
-  </div>
-</section>
+    <svg class="wave day" aria-hidden="true" viewBox="0 0 1440 144" preserveAspectRatio="none">
+    <path opacity=".19" d="M0 9 Q470 211 959 76 T1610 53 V150 H0Z"/>
+    <path opacity=".42" d="M0 31 C525 241 957 -55 1440 27 V150 H0Z"/>
+    <path d="M0 49 C510 241 969 -19 1440 40 V150 H0Z"/>
+    <path fill="none" stroke="currentColor" stroke-opacity=".65" stroke-width="1.5" d="M0 14 C500 260 985 -71 1440 13"/></svg>
+  </section>
 
-<!-- ════════════════════════════════════════════════════════════ -->
-<!-- 17. FOOTER                                                   -->
-<!-- ════════════════════════════════════════════════════════════ -->
+  <section id="story">
+    <div class="wrap founder" id="problem">
+      <div class="whiteboard" aria-label="Illustrated whiteboard showing how Leo’s balance changes">
+        <i class="magnet"></i><i class="magnet other"></i>
+        <div class="scribble">Leo’s pocket money</div>
+        <div class="ledger"><span>Last time</span><span>$86.01</span><span>Watered the garden</span><span>+ $2.00</span><span>Now</span><strong>$88.01</strong>
+        </div>
+        <div class="draw"><svg viewBox="0 0 200 64" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" aria-hidden="true"><path d="M7 13 Q22 28 39 26 L156 25 Q174 27 188 11 M13 24 Q26 36 53 34 L150 32 Q174 34 186 21 M44 35 C28 33 26 58 43 57 S60 34 44 36 M150 34 C132 36 136 57 151 56 S166 34 150 34 M43 46 l1 1 M149 45 l1 1 M83 9 l19 8 -4 -13 19 9"/></svg> $87 ✓</div>
+        <i class="marker"></i>
+      </div>
+      <div>
+        <h2 id="founder-heading">It started with<br><em>a whiteboard.</em></h2>
+        <p>We were using a whiteboard to keep track of the kids’ pocket money. We wanted to see the same thing on our phones and let the kids check for themselves. We didn’t want to open bank accounts for them yet.</p>
+        <p>When I built the first version, the kids understood it straight away and started using it.</p>
+        <a href="/articles/why-familypocket-exists/">Why I built FamilyPocket →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap faq">
+      <div class="faq-intro">
+        <h2>Questions about <em>FamilyPocket</em></h2>
+        <p>FamilyPocket is a pocket money tracker for iPhone, iPad and Android, for the years before kids need bank accounts.</p>
+      </div>
+      <div class="answers-list">
+        <details open>
+          <summary>Can I use FamilyPocket on my own?</summary>
+          <p>Yes. Start with a name, nickname or label and a balance for each child. Record money in and out on your phone. Add weekly allowances, jobs or a device for the kids whenever you’re ready.</p>
+        </details>
+        <details id="privacy">
+          <summary>Does FamilyPocket hold real money?</summary>
+          <p>No. You look after the money. FamilyPocket records the balances you agree on as a family. It doesn’t hold or transfer funds, issue debit cards or provide banking services.</p>
+        </details>
+        <details>
+          <summary>Are there any ads?</summary>
+          <p>No. FamilyPocket is ad-free for parents and kids. The optional Family Plan helps fund the app.</p>
+        </details>
+        <details>
+          <summary>Do the kids need an account?</summary>
+          <p>No. Kids don’t need an email address or their own login. If you choose to link a device, they can check their balance, see recent transactions, claim jobs and update their wishlist.</p>
+        </details>
+        <details>
+          <summary>Can both parents track pocket money?</summary>
+          <p>Yes. Link another parent’s phone for free with your household invite code. You can both update the same record, even if one of you uses an iPhone and the other uses Android.</p>
+        </details>
+        <details>
+          <summary>What if we don’t pay for chores?</summary>
+          <p>You can just record gifts and spending, or set an automatic weekly allowance for each child. You can skip the next allowance when you need to.</p>
+        </details>
+        <details>
+          <summary>How do jobs and chores work?</summary>
+          <p>Choose who can do each job, how much it’s worth and whether it repeats. You can record a completed job yourself. If a child claims a job, you can approve or decline it. Their balance only goes up when you approve it.</p>
+        </details>
+        <details>
+          <summary>How does a wishlist work?</summary>
+          <p>Kids can add something they’re saving for and its price. FamilyPocket shows how much more they need or whether they have enough. It doesn’t put money aside or buy anything.</p>
+        </details>
+        <details>
+          <summary>Is FamilyPocket free?</summary>
+          <p>You can add money, record spending and share FamilyPocket across multiple devices for free. Weekly allowances are free until your household has used its 20 free job payments. After that, an annual Family Plan is needed for more job payments and automatic weekly allowances.</p>
+        </details>
+      </div>
+      <div class="reading" id="compare">
+        <h3 id="compare-heading">Guides for parents</h3>
+        <p>Some pocket money apps give kids a spending card. FamilyPocket keeps track of the money you still look after.</p>
+        <a href="/articles/compare-pocket-money-apps/#matrix">Compare pocket money apps</a>
+        <a href="/articles/how-much-pocket-money-should-i-give-my-child/">How much pocket money should I give my child?</a>
+        <a href="/articles/should-kids-get-paid-for-chores/">Should kids get paid for chores?</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="end" id="plan"><svg class="wave reverse" aria-hidden="true" viewBox="0 0 1440 144" preserveAspectRatio="none">
+    <path opacity=".19" d="M0 9 Q470 211 959 76 T1610 53 V150 H0Z"/>
+    <path opacity=".42" d="M0 31 C525 241 957 -55 1440 27 V150 H0Z"/>
+    <path d="M0 49 C510 241 969 -19 1440 40 V150 H0Z"/>
+    <path fill="none" stroke="currentColor" stroke-opacity=".65" stroke-width="1.5" d="M0 14 C500 260 985 -71 1440 13"/></svg>
+    <div class="wrap ending">
+      <div class="close-brand">
+        <div class="seal">
+          <div class="orb"></div><img loading="lazy" decoding="async" class="prop pocket" src="/media/pocket.webp" alt=""><i class="star a"></i><i class="star b"></i><i class="star c"></i>
+        </div>
+        <div class="final-line">Pocket money tracking before kid banking.</div>
+        <p>You keep the money. FamilyPocket keeps track.</p>
+      </div>
+      <div id="get">
+        <h2>What’s <em>free?</em></h2>
+        <p><strong>Tracking pocket money and sharing across multiple devices are free.</strong> Add money, record spending and link another parent’s phone or a shared device for the kids.</p>
+        <p>Your household gets <strong>20 free job payments in total</strong>. Jobs you pay directly and claims you approve both count.</p>
+        <p>Weekly allowances don’t count towards the 20. If you never pay for jobs, automatic allowances stay free.</p>
+        <p>After 20 job payments, you’ll need the annual Family Plan for more job payments and automatic allowances. Manual entries and device sharing stay free.</p>
+        <p class="price">You’ll see the price in your local currency in the app before you subscribe.</p>
+        <div class="stores">
+          <a href="https://apps.apple.com/app/familypocket-pocket-money/id6764750428"><img loading="lazy" decoding="async" src="/images/app-store-badge.svg" alt="Download on the App Store"></a>
+          <a href="https://play.google.com/store/apps/details?id=com.familypocket.app"><img loading="lazy" decoding="async" src="/images/google-play-badge.png" alt="Get it on Google Play"></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
 <footer>
-  <div class="footer-grid">
-    <div class="footer-col">
-      <h5>FamilyPocket</h5>
+  <div class="wrap foot">
+    <div>
+      <a class="brand" href="#top"><img loading="lazy" decoding="async" src="/media/icon.webp" alt="">FamilyPocket</a>
       <p>Pocket money tracking before kid banking.</p>
-      <a class="footer-facebook" href="https://www.facebook.com/profile.php?id=61593134020857" target="_blank" rel="noopener noreferrer">
-        <img src="/facebook-icon.svg" alt="" />
-        <span>Follow our apps on Facebook</span>
-      </a>
+      <a href="https://www.facebook.com/profile.php?id=61593134020857">Follow our apps on Facebook</a>
     </div>
-    <div class="footer-col">
-      <h5>Links</h5>
-      <ul>
-        <li><a href="#how">How it works</a></li>
-        <li><a href="#faq">FAQ</a></li>
-        <li><a href="/articles/compare-pocket-money-apps/">Compare apps</a></li>
-        <li><a href="/articles/">Articles</a></li>
-        <li><a href="/support.html">Support</a></li>
-        <li><a href="/privacy.html">Privacy Policy</a></li>
-      </ul>
+    <div><strong>FamilyPocket</strong>
+      <a href="#how">How it works</a>
+      <a href="#family">Kids View</a>
+      <a href="#plan">Family Plan</a>
+      <a href="#faq">FAQs</a>
     </div>
-    <div class="footer-col">
-      <h5>Our other apps</h5>
-      <ul>
-        <li><a href="https://www.familymeals.co.nz/">FamilyMeals - family meal planner</a></li>
-        <li><a href="https://www.dayssince.co.nz/">Time Since - private day counter</a></li>
-        <li><a href="https://www.familykeepsake.app/">FamilyKeepsake - kids' keepsake catalogue</a></li>
-      </ul>
+    <div><strong>For parents</strong>
+      <a href="/articles/">Articles</a>
+      <a href="/articles/compare-pocket-money-apps/">Compare apps</a>
+      <a href="/support.html">Support</a>
+      <a href="/privacy.html">Privacy</a>
     </div>
-    <div class="footer-col">
-      <h5>Trust</h5>
-      <p>No kid email. No debit card. No real money held. No ads. Parents stay in control.</p>
+    <div id="other-apps"><strong id="other-apps-heading">Our other apps</strong>
+      <a href="https://www.familymeals.co.nz/">FamilyMeals</a>
+      <a href="https://www.dayssince.co.nz/">Time Since</a>
+      <a href="https://www.familykeepsake.app/">FamilyKeepsake</a>
     </div>
   </div>
-  <div class="footer-legal">
-    FamilyPocket records pocket money balances for your family. It does not provide banking, payment, wallet or stored-value services.
+  <div class="wrap bottom"><span>FamilyPocket doesn’t hold or transfer money, issue cards or provide banking services.</span>
+    <a href="#top">Back to top ↑</a>
   </div>
 </footer>
 
+<dialog id="download" aria-labelledby="download-title">
+  <div class="download-body">
+    <button class="close-download" aria-label="Close download options">×</button>
+    <img class="download-icon" alt="" width="72" height="72" src="/media/icon.webp">
+    <h2 id="download-title">Get <em>FamilyPocket</em></h2>
+    <p>Start on your phone. Sharing across your family’s devices is free too.</p>
+    <div class="download-links"></div>
+    <a href="#get">What’s free?</a>
+  </div>
+</dialog>
+
+<dialog id="photo" aria-label="Full app screenshot">
+  <div>
+    <button id="size">Zoom in</button>
+    <button class="dismiss" aria-label="Close screenshot">×</button>
+  </div>
+  <figure></figure>
+</dialog>
+
+<dialog id="movie" aria-label="FamilyPocket in 30 seconds">
+  <button aria-label="Close video" id="close">×</button>
+  <video controls playsinline preload="none" muted aria-label="FamilyPocket app tour"></video>
+  <a id="file" href="/media/familypocket.mp4">Open the film directly ↗</a>
+</dialog>
 </body>
 </html>
